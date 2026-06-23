@@ -1,0 +1,7 @@
+{
+  "category": "Compilation Failure",
+  "severity": "blocker",
+  "root_cause": "Maven compilation failed with 'cannot find symbol', indicating the code references a class/method/field not available on the compile classpath or incompatible with the JDK used in Jenkins (missing import/dependency, renamed symbol, or mismatched Java version).",
+  "recommended_fix": "Inspect the full compiler error to identify the exact missing symbol and file/line; if it is from a third-party library, add or correct the dependency and scope in pom.xml and verify with 'mvn dependency:tree'; if it is your code, fix package names/imports or update/restore the symbol; ensure Jenkins uses the intended JDK and that maven-compiler-plugin source/target (or release) match your code (configure toolchains or set JAVA_HOME accordingly); clean workspace and run 'mvn clean compile' again.",
+  "developer_summary": "Jenkins Maven build failed during compilation due to 'cannot find symbol'. Likely a missing dependency/import or a JDK/version mismatch on the agent. Identify the missing symbol from the detailed compiler output, add the correct dependency or fix imports, and align Jenkins JDK and maven-compiler-plugin settings with the project."
+}

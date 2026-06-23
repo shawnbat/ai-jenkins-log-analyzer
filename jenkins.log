@@ -1,0 +1,5 @@
+[INFO] Building application
+[INFO] Running tests
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin
+Compilation failure
+cannot find symbol
